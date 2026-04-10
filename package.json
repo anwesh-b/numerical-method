@@ -18,7 +18,7 @@
   ],
   "author": "Anwesh Budhathoki",
   "dependencies": {
-    "mathjs": "6.6.1"
+    "mathjs": "15.2.0"
   },
   "license": "ISC",
   "bugs": {
